@@ -1,0 +1,43 @@
+AI AUTOMATION SYSTEM
+
+Project Type:
+Demo Flask Application
+
+Technology Stack:
+- Python Flask
+- HTML5
+- CSS3
+- JavaScript
+
+Features:
+1. Responsive UI
+2. 3D Rotating AI Cube
+3. Modern Glassmorphism Design
+4. Interactive Workflow Button
+5. Flask Backend
+
+Run Instructions:
+
+1. Create virtual environment
+
+python -m venv venv
+
+2. Activate
+
+Windows:
+venv\Scripts\activate
+
+Mac/Linux:
+source venv/bin/activate
+
+3. Install Flask
+
+pip install flask
+
+4. Run application
+
+python app.py
+
+5. Open browser
+
+http://127.0.0.1:5000
