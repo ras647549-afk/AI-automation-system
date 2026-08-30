@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <header>
+        <h1 class="logo">AI Automation System</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Solutions</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-text">
+                <h2>Future of Intelligent Automation</h2>
+
+                <p>
+                    Automate workflows, integrate AI agents,
+                    optimize operations, and scale your business
+                    with next-generation automation systems.
+                </p>
+
+                <button id="demoBtn">
+                    Launch AI Workflow
+                </button>
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="cube">
+                    <div class="face front">AI</div>
+                    <div class="face back">BOT</div>
+                    <div class="face right">ML</div>
+                    <div class="face left">DATA</div>
+                    <div class="face top">AUTO</div>
+                    <div class="face bottom">SYS</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>AI Agents</h3>
+                <p>
+                    Deploy intelligent agents to automate repetitive
+                    business tasks.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Workflow Automation</h3>
+                <p>
+                    Connect applications and streamline operations
+                    automatically.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Analytics</h3>
+                <p>
+                    Real-time monitoring and performance insights.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
